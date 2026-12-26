@@ -1,2 +1,2 @@
-# m-h-nh-t-ng-t-c
+# mohinhtuongtac
 mô hình tương tác
