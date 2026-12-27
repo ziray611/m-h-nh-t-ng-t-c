@@ -1,4 +1,4 @@
-# Mô Hình Tế Bào Thực Vật — Lớp 10/1 · THPT Hoàng Diệu
+# mohinhtuongtac
 
 Website học tập tương tác sử dụng hình mô hình tế bào thực vật 3D và hồ sơ 14 thành phần/bào quan.
 
